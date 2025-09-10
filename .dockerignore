@@ -1,0 +1,12 @@
+_build
+.rebar3
+*.beam
+*.o
+*.so
+*.dll
+*.a
+*.dylib
+erl_crash.dump
+*.log
+*.swp
+*.dump

@@ -1,0 +1,28 @@
+{
+    "users" :[
+        {"userID" : "0",
+        "userName" : "Twinkle",
+        "userPhone" : "3003",
+        "userAuth":{
+            "authType" : "yes",
+            "userLogin" : "3003",
+            "userPass": "test"
+        }},
+        {"userID" : "1",
+        "userName" : "Zoiper",
+        "userPhone" : "3005",
+        "userAuth":{
+            "authType" : "no",
+            "userLogin" : "3005",
+            "userPass": "1234"
+        }},
+        {"userID" : "2",
+        "userName" : "Linphone",
+        "userPhone" : "3004",
+        "userAuth":{
+            "authType" : "yes",
+            "userLogin" : "3004",
+            "userPass": "1234"
+        }}
+    ]
+}

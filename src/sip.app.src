@@ -1,0 +1,18 @@
+{application, sip, [
+    {description, "Sip Alarm app"},
+    {vsn, "0.1.0"},
+    {modules, [
+        sip_app,
+        sip_sup,
+        sip_server,
+        sip_client,
+        sip_alarm,
+        sip_db,
+        sip_slave
+    ]},
+    {registered, [sip_sup]},
+    {applications, [kernel, stdlib, nksip]},
+    {mod, {sip_app, []}},
+    {env, [{first_node, 'sip@127.0.0.1'},
+           {second_node, 'sip2@127.0.0.1'}]}
+]}.
